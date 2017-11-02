@@ -7,4 +7,4 @@
 
 ### 公共发包
 
-[结合事件的数据趋势预测](pack-event-data-forecast)
+[结合事件的数据趋势预测](https://shimo.im/doc/vrVcD9lrLUkDKunt?r=GJ1P0E)
