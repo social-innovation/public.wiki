@@ -8,3 +8,5 @@
 ### 公共发包
 
 [结合事件的数据趋势预测](https://shimo.im/doc/vrVcD9lrLUkDKunt?r=GJ1P0E)
+
+[行为传播网络可视化建模](communication network visual modeling)
