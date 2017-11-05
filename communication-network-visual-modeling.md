@@ -33,6 +33,10 @@ https://shimo.im/docs/7iTbu797tMAkK5or?r=GJ1P0E
 ```yaml
 point:
   id: <string> # 字符串，节点唯一标识
+  name: <string> # 字符串，节点的名称
+  location:
+    lng: <number> # 数值，经度
+    lat: <number> # 数值，纬度
   action_times: [<datetime>] # 时间值数组，记录特定行为在此节点上先后发生的时间
 ```
 
@@ -42,17 +46,29 @@ point:
 
 ```yaml
 relation_type:
-  name: <string> # 关系类型的名称
-  weight: <number> # 关系类型的权重
+  name: <string> # 字符串，关系类型的名称
+  weight: <number> # 数值，关系类型的权重
 ```
 
 ### 关系
 
+节点之间的关系，两个节点之间有可能存在多个不同类型关系
+
 ```yaml
 relation:
-  from: <string> # 关系起点的节点 id
-  to: <strimg> # 关系终点的节点 id
-  type: <string> # 关系类型，对应 relation_type.name
+  from: <string> # 字符串，关系起点的节点 id，对应 point.id
+  to: <strimg> # 字符串，关系终点的节点 id，对应 point.id
+  type: <string> # 字符串，关系类型，对应 relation_type.name
 ```
 
 ### 圈子
+
+具有某一类特定数学特征的节点形成圈子。圈子中所包括的节点**必须能够形成连通图**，在此基础上，圈子中的节点可以被“折叠”为一个节点。
+
+```yaml
+group:
+  id: <string> # 字符串，圈子的唯一标识
+  name: <string> # 字符串，圈子的名称
+  points: [<string>] # 字符串数组，圈子中包含的节点 id，对应 points.id
+```
+
