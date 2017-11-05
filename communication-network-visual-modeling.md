@@ -7,19 +7,6 @@
 
 研究方法主要是回归分析，数值预测，图论算法。
 
-
-## 相关文档
-
-传播网络构建分析工作推进摘要(2017-10-30)  
-https://shimo.im/docs/XEtcl0HieoEGEhTA
-
-传播网络可视化建模与实现建议  
-https://shimo.im/docs/0IbipQY3lPwxlLas
-
-传播网络可视化探索内容  
-https://shimo.im/docs/7iTbu797tMAkK5or?r=GJ1P0E
-
-
 ## 可视化建模
 
 以下数据结构建模针对数据可视化需要考虑，不完全等同于在其他场景下（数据持久化，算法）的数据结构。
