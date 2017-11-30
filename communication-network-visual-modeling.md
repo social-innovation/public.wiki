@@ -38,16 +38,6 @@ PointType:
   weight: <number> # 数值，节点类型的权重
 ```
 
-### 关系类型
-
-节点之间的关系具有不同的类型，每种关系类型具有不一样的权重。
-
-```yaml
-LinkType:
-  name: <string> # 字符串，关系类型的名称
-  weight: <number> # 数值，关系类型的权重
-```
-
 ### 关系
 
 节点之间的关系，两个节点之间有可能存在多个不同类型关系
@@ -57,6 +47,16 @@ Link:
   from: <string> # 字符串，关系起点的节点 id，对应 Point.id
   to: <strimg> # 字符串，关系终点的节点 id，对应 Point.id
   type: <string> # 字符串，关系类型，对应 LinkType.name
+```
+
+### 关系类型
+
+节点之间的关系具有不同的类型，每种关系类型具有不一样的权重。
+
+```yaml
+LinkType:
+  name: <string> # 字符串，关系类型的名称
+  weight: <number> # 数值，关系类型的权重
 ```
 
 ### 圈子
