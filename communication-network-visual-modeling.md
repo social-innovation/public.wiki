@@ -25,6 +25,17 @@ Point:
     lng: <number> # 数值，经度
     lat: <number> # 数值，纬度
   action_times: [<datetime>] # 时间值数组，记录特定行为在此节点上先后发生的时间
+  type: <string> # 字符串，节点类型，对应 PointType.name
+```
+
+### 节点类型
+
+有必要时，给节点（人）区分不同的类型，目的是标记不同的权重
+
+```yaml
+PointType:   
+  name: <string> # 字符串，节点类型的名称
+  weight: <number> # 数值，节点类型的权重
 ```
 
 ### 关系类型
